@@ -1,16 +1,83 @@
-## Hi there 👋
-[![GitHub Streak](https://streak-stats.demolab.com?user=haseeb-muneer)](https://git.io/streak-stats)
-<!--
-**haseeb-muneer/haseeb-muneer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+#   <img src="https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif" width="30px"/> Hi, I'm Muhammad Haseeb Muneer
 
-Here are some ideas to get you started:
+<div align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Calibri+Code&size=32&duration=2800&pause=2000&color=2AA198&center=true&vCenter=true&width=940&lines=Software+Engineer;Full+Stack+Developer" alt="Typing SVG" />
+</div>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=haseeb-muneer&label=Profile%20views&color=0e75b6&style=flat" alt="Profile Views" />
+</div>
+
+
+
+> CS Student @ University of Education, Lahore 🇵🇰 
+
+```js
+const me = {
+  university : "University of Education, Lahore 🇵🇰",
+  stack      : "MongoDB · Express.js · React.js · Node.js",
+  motto      : "Learn → Break → Fix → Ship 🚀"
+};
+```
+
+---
+
+### 🍃 M — MongoDB
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Mongoose](https://img.shields.io/badge/Mongoose-880000?style=flat-square&logo=mongoose&logoColor=white)
+![Atlas](https://img.shields.io/badge/Atlas-13aa52?style=flat-square&logo=mongodb&logoColor=white)
+
+### ⚡ E — Express.js
+![Express](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
+
+### ⚛️ R — React.js
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Redux](https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
+![React Router](https://img.shields.io/badge/React_Router-CA4245?style=flat-square&logo=react-router&logoColor=white)
+
+### 🟢 N — Node.js
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=flat-square&logo=socket.io&logoColor=white)
+![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white)
+
+---
+
+### 🛠️ Tools & Extras
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Home Assistant](https://img.shields.io/badge/Home_Assistant-41BDF5?style=flat-square&logo=home-assistant&logoColor=white)
+
+---
+
+[![GitHub Streak](https://streak-stats.demolab.com?user=haseeb-muneer&theme=dark&hide_border=true&background=0D1117&ring=00FF88&fire=00FF88&currStreakLabel=00FF88)](https://git.io/streak-stats)
+
+
+
+---
+
+---
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,60:0d2e1a,100:238636&height=80&section=header&animation=fadeIn" width="100%"/>
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&lines=Thanks+for+visiting!+%F0%9F%91%8B;Let%27s+build+something+amazing+together!;Open+to+new+opportunities!+%F0%9F%9A%80" alt="Typing SVG" />
+
+<br/>
+
+![Open to Work](https://img.shields.io/badge/%F0%9F%9F%A2%20Open%20to-Work-238636?style=for-the-badge&labelColor=0d1117)
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:238636,60:0d2e1a,100:0d1117&height=80&section=footer&animation=fadeIn" width="100%"/>
+
+
+
+
