@@ -4,9 +4,9 @@
   <img src="https://readme-typing-svg.herokuapp.com?font=Calibri+Code&size=32&duration=2800&pause=2000&color=2AA198&center=true&vCenter=true&width=940&lines=Software+Engineer;Full+Stack+Developer" alt="Typing SVG" />
 </div>
 
-<div align="center">
+<!-- <div align="center">
   <img src="https://komarev.com/ghpvc/?username=haseeb-muneer&label=Profile%20views&color=0e75b6&style=flat" alt="Profile Views" />
-</div>
+</div> -->
 
 
 
