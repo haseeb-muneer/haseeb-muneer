@@ -73,6 +73,9 @@ Full-stack multi-vendor e-commerce platform — Stripe payments, Cloudinary uplo
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=haseeb-muneer&layout=compact&theme=github_dark&hide_border=true"/>
 </p>
 
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=haseeb-muneer&theme=github-dark&hide_border=true"/>
+</p>
 ---
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,60:0d2e1a,100:238636&height=80&section=header&animation=fadeIn" width="100%"/>
