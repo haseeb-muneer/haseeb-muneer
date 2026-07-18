@@ -68,7 +68,11 @@ Full-stack multi-vendor e-commerce platform — Stripe payments, Cloudinary uplo
 
 ---
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=haseeb-muneer&theme=dark&hide_border=true&background=0D1117&ring=00FF88&fire=00FF88&currStreakLabel=00FF88)](https://github.com/haseeb-muneer)
+## 🔥 GitHub Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=haseeb-muneer&theme=github-dark-blue&hide_border=true" />
+</p>
 
 ---
 
