@@ -75,13 +75,6 @@ A standalone authentication system implementing JWT cookie auth, protected route
 
 ### Tech Stack
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,py,cpp,java,nodejs,express,react,nextjs,redux,tailwind,jest,postgres,mongodb,mysql,sqlite,docker,githubactions,linux,aws,vercel,firebase,supabase,git&amp;perline=12&amp;theme=dark" />
-    <img src="https://skillicons.dev/icons?i=ts,js,py,cpp,java,nodejs,express,react,nextjs,redux,tailwind,jest,postgres,mongodb,mysql,sqlite,docker,githubactions,linux,aws,vercel,firebase,supabase,git&amp;perline=12&amp;theme=light" alt="Tech Stack" />
-  </picture>
-</p>
-
 - **Languages:** TypeScript · JavaScript · Python · SQL · C/C++ · Java
 - **Backend & Web:** Node.js · Express.js · React · Next.js · Redux Toolkit · Tailwind CSS · Socket.IO · REST APIs
 - **Databases:** PostgreSQL · MongoDB · MySQL · SQLite
@@ -97,3 +90,7 @@ A standalone authentication system implementing JWT cookie auth, protected route
     <img src="https://github-readme-activity-graph.vercel.app/graph?username=haseeb-muneer&amp;bg_color=ffffff&amp;color=24292f&amp;line=2da44e&amp;point=24292f&amp;area=true&amp;hide_border=true" alt="Contribution Activity Graph" />
   </picture>
 </p>
+
+---
+
+<img src="./assets/banner.jpg" width="100%" alt="Tech Stack Banner">
