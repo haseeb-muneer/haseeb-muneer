@@ -86,8 +86,8 @@ A standalone authentication system implementing JWT cookie auth, protected route
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=haseeb-muneer&amp;bg_color=0d1117&amp;color=8b949e&amp;line=2ea043&amp;point=ffffff&amp;area=true&amp;hide_border=true" />
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=haseeb-muneer&amp;bg_color=ffffff&amp;color=24292f&amp;line=2da44e&amp;point=24292f&amp;area=true&amp;hide_border=true" alt="Contribution Activity Graph" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=haseeb-muneer&amp;bg_color=0d1117&amp;color=8b949e&amp;line=2ea043&amp;point=ffffff&amp;area=true&amp;hide_border=true" />
+    <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=haseeb-muneer&amp;bg_color=ffffff&amp;color=24292f&amp;line=2da44e&amp;point=24292f&amp;area=true&amp;hide_border=true" alt="Contribution Activity Graph" />
   </picture>
 </p>
 
